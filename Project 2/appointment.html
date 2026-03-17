@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="appointment.css">
+    <script>
+function bookAppointment(){
+    alert("📅 Your appointment request has been submitted successfully!");
+}
+</script>
+</head>
+<body>
+    <div class="navbar">
+            <a href="index.html">🏥 Home Page</a>
+            <a href="service.html">🩺 Services Provided</a>
+            <a href="staff.html">👨‍⚕️ Doctors / Staff Page</a>
+            <a href="contact.html">📞 Contact Info</a>
+            <a href="emergency.html">🚨 Emergency</a>
+            <a href="PetAgeCalculator.html">🐶 Pet Age Calculator</a>
+            <a href="faqs.html">❓ FAQs</a>
+            <a href="ask.html">💬 Pet Help</a>
+            <a href="review.html">⭐ Reviews</a>
+            <a href="blogs.html">📝 Blog</a>
+            <a href="vaccination.html">💉 Vaccination Schedule</a>
+            <a href="new.html">🐾 New Pet Owners</a>
+            <a href="gallery.html">🖼️ Gallery</a>
+        </div>
+<div id="book">
+            <fieldset>
+            <legend><h3>📅 APPOINTMENT</h3></legend>
+            <form action="confirm.html">
+                <label for="name">👤 Owner Name:</label>
+                <input type="text" id="name" required><br><br>
+
+                <label for="pname">🐾 Pet Name:</label>
+                <input type="text" id="pname" required><br><br>
+
+                <label for="animal">🐶 Animal</label>
+                <select id="animal">
+                    <option disabled selected>Select Animal</option>
+                    <option>Dog</option>
+                    <option>Cat</option>
+                    <option>Rabbit</option>
+                    <option>Hamsters</option>
+                    <option>Rats & Mice</option>
+                    <option>Ferrets</option>
+                    <option>Horse</option>
+                    <option>Cow</option>
+                    <option>Goat</option>
+                    <option>Sheep</option>
+                    <option>Other</option>
+                </select><br><br>
+
+                <label for="breed">🧬 Breed:</label>
+                <input type="text" id="breed"><br><br>
+
+                <label for="age">🎂 Age:</label>
+                <input type="number" id="age" max="100" min="0" required><br><br>
+
+                <input type="radio" id="male">
+                <label for="male">♂️ Male</label>
+
+                <input type="radio" id="female">
+                <label for="female">♀️ Female</label><br><br>
+
+                <label for="service">🩺 Service</label>
+                <select id="service">
+                    <option disabled selected>Select Service</option>
+                    <option>General health checkups</option>
+                    <option>Vaccinations</option>
+                    <option>Surgery</option>   
+                    <option>Dental care</option>
+                    <option>Emergency care</option>
+                    <option>Diagnostics (X-ray, blood tests)</option>
+                    <option>Grooming</option>
+                </select><br><br>
+
+                <label for="date">📅 Select Appointment Date:</label>
+                <input type="date" id="date"><br><br>
+
+                <label for="time">⏰ Select Appointment Time:</label>
+                <input type="time" id="time"><br><br>
+
+                <button type="submit">✅ Book</button>
+                <button type="reset">🔄 Reset</button>
+            </form>
+            </fieldset>
+        </div>
+        <hr>
+         <footer>© 2026 Paws & Claws Care Animal Hospital. All rights reserved.</footer>
+        </body>
+        </html>

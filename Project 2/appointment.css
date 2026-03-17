@@ -1,0 +1,117 @@
+label{
+    font-size: 25px;
+    font-weight: bold;
+}
+input{
+    font-size: 20px;
+}
+select{
+    font-size: 20px;
+}
+#book
+{
+  justify-content: center;   
+  align-items: center;  
+}
+button{
+  font-size: 20px;
+}  
+a:hover{
+    background-color: rgb(72, 190, 72);
+    border-radius: 20px;
+}
+body {
+  font-family: Arial, sans-serif;
+   background-image: url('https://i.pinimg.com/1200x/0d/47/a1/0d47a1399e691b4a5bbc55d95e6027fa.jpg');
+}
+legend{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* Form box */
+form {
+  width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #000;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  color: darkblue;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+}
+
+/* Inputs, select, textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+  width: 100%;
+  padding: 2px;
+  margin-top: 6px;
+  border: 1px solid #999;
+  border-radius: 5px;
+}
+
+/* Radio buttons spacing */
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+  padding: 20px 15px;
+  margin-top: 10px;
+  border: none;
+  background-color: darkblue;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="reset"] {
+  background-color: gray;
+}
+
+input[type="submit"]:hover {
+  background-color: green;
+}
+
+input[type="reset"]:hover {
+  background-color: red;
+}
+.navbar {
+            overflow: hidden;
+        }
+
+        /* Navbar links */
+        .navbar a {
+            float: left;
+            color:black;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            
+            
+        }
+        .fix{
+            position:fixed
+        }
+        a{
+    font-size: 25px;
+}
+a:visited{
+    color:darkgreen;
+}

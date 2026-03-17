@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pet Help</title>
+<style>
+body{
+    background-image:url("https://i.pinimg.com/1200x/0d/47/a1/0d47a1399e691b4a5bbc55d95e6027fa.jpg");
+    font-family: Arial, sans-serif;
+    text-align:center;
+}
+.box{
+    width:400px;
+    margin:100px auto;
+    padding:20px;
+    border-radius:10px;
+    background-color:#e8f5e9;
+}
+input{
+    width:80%;
+    padding:10px;
+    font-size:16px;
+}
+button{
+    padding:10px 20px;
+    margin-top:10px;
+    background-color:green;
+    color:white;
+    border:none;
+    border-radius:8px;
+}
+#answer{
+    margin-top:15px;
+    font-size:18px;
+    color:darkblue;
+}
+.navbar {
+    overflow: hidden;
+}
+.navbar a {
+    float: left;
+    color:black;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none; 
+}
+a:hover{
+    background-color: rgb(72, 190, 72);
+    border-radius: 20px;
+}
+a{
+    font-size: 25px;
+}
+a:visited{
+    color:darkgreen;
+}
+</style>
+</head>
+<body>
+<div class="navbar">
+            <a href="index.html">🏥 Home Page</a>
+            <a href="appointment.html">📅 Appointment</a>
+            <a href="service.html">🩺 Services Provided</a>
+            <a href="staff.html">👨‍⚕️ Doctors / Staff Page</a>
+            <a href="contact.html">📞 Contact Info</a>
+            <a href="emergency.html">🚨 Emergency</a>
+            <a href="PetAgeCalculator.html">🐶 Pet Age Calculator</a>
+            <a href="faqs.html">❓ FAQs</a>
+            <a href="review.html">⭐ Reviews</a>
+            <a href="blogs.html">📝 Blog</a>
+            <a href="vaccination.html">💉 Vaccination Schedule</a>
+            <a href="new.html">🐾 New Pet Owners</a>
+            <a href="gallery.html">🖼️ Gallery</a>
+        </div>
+<div class="box">
+<h2>🐾 Ask About Your Pet</h2>
+<input type="text" id="question" placeholder="Ask a question...">
+<br><br>
+<button onclick="getAnswer()">Ask</button>
+<p id="answer"></p>
+</div>
+<script>
+function getAnswer(){
+let q = document.getElementById("question").value.toLowerCase();
+let ans = "";
+if(q.includes("vaccination")){
+ans = "💉 Pets need regular vaccinations to stay healthy.";
+}
+else if(q.includes("food")){
+ans = "🍖 Give balanced food suitable for your pet's age and breed.";
+}
+else if(q.includes("bath")){
+ans = "🛁 Most pets need a bath every 2–4 weeks.";
+}
+else if(q.includes("doctor")){
+ans = "👨‍⚕️ Visit the vet at least once a year for a health check.";
+}
+else{
+ans = "🐾 Please contact our hospital for more information.";
+}
+document.getElementById("answer").innerHTML = ans;
+}
+</script>
+ <footer>© 2026 Paws & Claws Care Animal Hospital. All rights reserved.</footer>
+</body>
+</html>

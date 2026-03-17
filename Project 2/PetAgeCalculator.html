@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pet Age Calculator</title>
+<style>
+a{
+    font-size: 25px;
+}
+a:visited{
+    color:darkgreen;
+}
+body{
+    background-image:url("https://i.pinimg.com/1200x/0d/47/a1/0d47a1399e691b4a5bbc55d95e6027fa.jpg");
+    font-family: Arial, sans-serif;
+    text-align:center;
+}
+/* Calculator Box */
+.calculator{
+    background-color:white;
+    width:300px;
+    margin:100px auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+}
+/* Heading */
+.calculator h2{
+    color:darkgreen;
+}
+/* Input box */
+input{
+    width:80%;
+    padding:10px;
+    font-size:16px;
+    margin:10px;
+    border-radius:8px;
+    border:1px solid gray;
+}
+/* Button */
+button{
+    padding:10px 20px;
+    font-size:16px;
+    background-color:green;
+    color:white;
+    border:none;
+    border-radius:8px;
+}
+button:hover{
+    background-color:darkgreen;
+}
+/* Result text */
+#result{
+    margin-top:15px;
+    font-size:18px;
+    color:darkblue;
+}
+.navbar {
+    overflow: hidden;
+}
+.navbar a {
+    float: left;
+    color:black;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none; 
+}
+a:hover{
+    background-color: rgb(72, 190, 72);
+    border-radius: 20px;
+}
+</style>
+</head>
+<body>
+     <div class="navbar">
+            <a href="index.html">🏥 Home Page</a>
+            <a href="appointment.html">📅 Appointment</a>
+            <a href="service.html">🩺 Services Provided</a>
+            <a href="staff.html">👨‍⚕️ Doctors / Staff Page</a>
+            <a href="contact.html">📞 Contact Info</a>
+            <a href="emergency.html">🚨 Emergency</a>
+            <a href="faqs.html">❓ FAQs</a>
+            <a href="ask.html">💬 Pet Help</a>
+            <a href="review.html">⭐ Reviews</a>
+            <a href="blogs.html">📝 Blog</a>
+            <a href="vaccination.html">💉 Vaccination Schedule</a>
+            <a href="new.html">🐾 New Pet Owners</a>
+            <a href="gallery.html">🖼️ Gallery</a>
+        </div>
+<div class="calculator">
+<h2>🐶 Pet Age Calculator</h2>
+<input type="number" id="petAge" placeholder="Enter Pet Age">
+<br>
+<button onclick="petAge()">Calculate</button>
+<p id="result"></p>
+</div>
+<script>
+function petAge(){
+    let age=document.getElementById("petAge").value;
+    let humanAge=age*7;
+    document.getElementById("result").innerHTML=
+    "🐾 Your pet's age in human years is: "+humanAge;
+}
+</script>
+ <footer>© 2026 Paws & Claws Care Animal Hospital. All rights reserved.</footer>
+</body>
+</html>
